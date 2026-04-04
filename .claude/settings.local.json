@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cp -r C:/Projects/vistara-tmp/. C:/Projects/Vistara/)",
+      "Bash(rm -rf C:/Projects/vistara-tmp)"
+    ]
+  }
+}
